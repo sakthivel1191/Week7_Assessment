@@ -1,0 +1,4 @@
+IT and Information Security Policy
+Page 1
+Employees must use multi-factor authentication for company accounts.
+Company passwords must not be shared with colleagues. Lost devices must be reported to the IT Helpdesk immediately.

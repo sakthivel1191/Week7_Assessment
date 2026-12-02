@@ -1,0 +1,16 @@
+
+{"question":"How many casual leaves per year?","answer":"12 casual leaves per calendar year.","source":"leave_policy.txt","page":1,"type":"simple"}
+{"question":"How many earned leave days are provided?","answer":"18 days of earned leave per calendar year.","source":"leave_policy.txt","page":1,"type":"simple"}
+{"question":"How many earned leaves can be carried forward?","answer":"Up to 30 days.","source":"leave_policy.txt","page":1,"type":"simple"}
+{"question":"How many days per week can employees work from home?","answer":"Up to 2 days per week with manager approval.","source":"work_from_home.txt","page":1,"type":"simple"}
+{"question":"What are the office working hours?","answer":"9:30 AM to 6:30 PM, Monday through Friday.","source":"attendance_policy.txt","page":1,"type":"simple"}
+{"question":"What is the meal reimbursement limit?","answer":"Rs. 800 per day.","source":"expense_policy.txt","page":1,"type":"simple"}
+{"question":"When should travel expenses be submitted?","answer":"Within 15 calendar days after the trip ends.","source":"expense_policy.txt","page":1,"type":"simple"}
+{"question":"How often are performance reviews conducted?","answer":"Twice each year, usually in June and December.","source":"performance_policy.txt","page":1,"type":"simple"}
+{"question":"What is the maternity leave duration and how can eligibility be confirmed?","answer":"Eligible employees may receive 26 weeks of maternity leave. Employees should contact HR to confirm eligibility.","source":"parental_leave.txt","page":1,"type":"multi"}
+{"question":"What is the work from home allowance and approval process?","answer":"Employees may work from home up to 2 days per week with manager approval. Requests must be submitted one working day in advance.","source":"work_from_home.txt","page":1,"type":"multi"}
+{"question":"What is the meal reimbursement limit and what proof is required?","answer":"Meal reimbursement is limited to Rs. 800 per day. Original bills or valid digital receipts must be attached.","source":"expense_policy.txt","page":1,"type":"multi"}
+{"question":"What are the password sharing and lost device rules?","answer":"Company passwords must not be shared. Lost devices must be reported to the IT Helpdesk immediately.","source":"it_security.txt","page":1,"type":"multi"}
+{"question":"Who won the 2022 FIFA World Cup?","answer":"I don't have information on that.","source":"","page":0,"type":"unanswerable"}
+{"question":"What is the company's annual revenue?","answer":"I don't have information on that.","source":"","page":0,"type":"unanswerable"}
+{"question":"How many sick leaves are provided?","answer":"I don't have information on that.","source":"","page":0,"type":"unanswerable"}
